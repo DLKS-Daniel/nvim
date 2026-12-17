@@ -1,15 +1,7 @@
 {
   "plugins": {
-    "codepointer.nvim": {
-      "rev": "88cf19a3e206ffb1e92f08ab06f7085e6cfbf52a",
-      "src": "https://github.com/KanielDasper/codepointer.nvim"
-    },
-    "mini.completion": {
-      "rev": "cdf8bdff3d98b1ef10dde0a3d4e727358fa89d41",
-      "src": "https://github.com/nvim-mini/mini.completion"
-    },
     "nvim-lspconfig": {
-      "rev": "6b6f65de414c5e5962ce4f68e2a73bb4affcf334",
+      "rev": "6658acf2ccc5234cc779207df69e0c82abb6b5f4",
       "src": "https://github.com/neovim/nvim-lspconfig"
     },
     "vim-fugitive": {
